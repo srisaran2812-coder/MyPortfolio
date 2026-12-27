@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>sri saran | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>sri saran</h1>
+        <p>Aspiring Data Analyst | Python Developer</p>
+        <nav>
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Hello! I am sri saran. I am interested in
+        Data Analytics, Python and Java development.</p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="skills-list">
+    <span>Python</span>
+    <span>Java</span>
+    <span>SQL</span>
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>Data Analytics</span>
+</div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <h3>Retail Sales Analysis</h3>
+        <p>Analyzed retail sales data using Python
+        and created visualizations.</p>
+    </section>
+    <section>
+    <h2>Saved Projects</h2>
+
+    {% for project in projects %}
+        <h3>{{ project[1] }}</h3>
+        <p>{{ project[2] }}</p>
+    {% endfor %}
+</section>
+    <section>
+    <h2>Add New Project</h2>
+
+    <form action="/add" method="POST">
+        <input type="text" name="name"
+        placeholder="Project Name" required>
+
+        <br><br>
+
+        <textarea name="description"
+        placeholder="Project Description"
+        required></textarea>
+
+        <br><br>
+
+        <button type="submit">Add Project</button>
+    </form>
+</section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: srisaran2812@gmail.com</p>
+    </section>
+
+    <footer>
+        <p>© 2026 srisaran. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
