@@ -1,83 +1,105 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>sri saran | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kobiga | Portfolio</title>
+    <link rel="stylesheet" href="/style.css">
 </head>
-
 <body>
 
-    <header>
-        <h1>sri saran</h1>
-        <p>Aspiring Data Analyst | Python Developer</p>
-        <nav>
-    <a href="#">Home</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-</nav>
-    </header>
+<header>
+    <nav>
+        <h2>Kobiga.</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
 
-    <section id="about">
-        <h2>About Me</h2>
-        <p>Hello! I am sri saran. I am interested in
-        Data Analytics, Python and Java development.</p>
-    </section>
-
-    <section id="skills">
-        <h2>My Skills</h2>
-        <div class="skills-list">
-    <span>Python</span>
-    <span>Java</span>
-    <span>SQL</span>
-    <span>HTML</span>
-    <span>CSS</span>
-    <span>Data Analytics</span>
-</div>
-    </section>
-
-    <section id="projects">
-        <h2>My Projects</h2>
-        <h3>Retail Sales Analysis</h3>
-        <p>Analyzed retail sales data using Python
-        and created visualizations.</p>
-    </section>
-    <section>
-    <h2>Saved Projects</h2>
-
-    {% for project in projects %}
-        <h3>{{ project[1] }}</h3>
-        <p>{{ project[2] }}</p>
-    {% endfor %}
+<section id="home" class="hero">
+    <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+    <h1>Hi, I'm <span>Kobiga</span></h1>
+    <h2>Aspiring Data Analyst | Python Developer</h2>
+    <p>Passionate about technology, programming and data analysis.</p>
+    <a href="#projects" class="btn">Explore My Work</a>
 </section>
-    <section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am an aspiring Data Analyst and Python Developer interested
+        in developing applications, analyzing data and learning new technologies.
+        I enjoy solving problems and building creative projects.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="skill-container">
+        <div class="skill">Python</div>
+        <div class="skill">Java</div>
+        <div class="skill">SQL</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">Data Analysis</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project-card">
+        <h3>Retail Sales Analysis</h3>
+        <p>
+            Analyzed retail sales data using Python and created
+            visualizations to identify business insights.
+        </p>
+    </div>
+
+    <h2 class="saved-heading">Saved Projects</h2>
+
+    <div class="project-container">
+        {% for project in projects %}
+        <div class="project-card">
+            <h3>{{ project[1] }}</h3>
+            <p>{{ project[2] }}</p>
+        </div>
+        {% else %}
+        <p>No additional projects added yet.</p>
+        {% endfor %}
+    </div>
+</section>
+
+<section id="add-project">
     <h2>Add New Project</h2>
 
     <form action="/add" method="POST">
         <input type="text" name="name"
-        placeholder="Project Name" required>
-
-        <br><br>
+               placeholder="Project Name" required>
 
         <textarea name="description"
-        placeholder="Project Description"
-        required></textarea>
-
-        <br><br>
+                  placeholder="Project Description"
+                  required></textarea>
 
         <button type="submit">Add Project</button>
     </form>
 </section>
 
-    <section id="contact">
-        <h2>Contact Me</h2>
-        <p>Email: srisaran2812@gmail.com</p>
-    </section>
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: your-email@example.com</p>
+    <p>GitHub: github.com/your-username</p>
+</section>
 
-    <footer>
-        <p>© 2026 srisaran. All Rights Reserved.</p>
-    </footer>
+<footer>
+    <p>© 2026 Kobiga. All Rights Reserved.</p>
+</footer>
 
+<script src="/script.js"></script>
 </body>
 </html>
