@@ -1,7 +1,16 @@
-// Welcome message
-console.log("Welcome to sri saran's Portfolio!");
+// Smooth scrolling for navigation links
+document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', function(event) {
+        const target = document.querySelector(this.getAttribute('href'));
 
-// Current year
-document.querySelector("footer p").textContent =
-    "© " + new Date().getFullYear() +
-    " srisaran. All Rights Reserved.";
+        if (target) {
+            event.preventDefault();
+            target.scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+    });
+});
+
+// Welcome message in browser console
+console.log("Welcome to srisaran's Portfolio!");
