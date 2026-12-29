@@ -13,4 +13,4 @@ document.querySelectorAll('nav a').forEach(link => {
 });
 
 // Welcome message in browser console
-console.log("Welcome to srisaran's Portfolio!");
+console.log("Welcome to Sri saran's Portfolio!");
